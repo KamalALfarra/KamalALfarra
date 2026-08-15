@@ -120,7 +120,7 @@ An AI-powered goal planning system that generates adaptive plans and intelligent
 
 ## 📫 Connect With Me
 
-* 💼 LinkedIn: *(Add your LinkedIn URL here)*
+* 💼 LinkedIn: *[kamal-farra](www.linkedin.com/in/kamal-farra-b8493a21a)*
 * 📧 Email: **[kamal153f@gmail.com](mailto:kamal153f@gmail.com)**
 
 ---
